@@ -1,0 +1,31 @@
+# 🌦 Weather App
+
+A simple Android weather app that shows real-time weather information using API.
+
+## 📱 Features
+
+* 🌍 Get current weather by city
+* 🌡 Temperature, humidity, wind speed
+* 🎨 Clean and simple UI
+* ⚡ Fast and lightweight
+
+## 🛠 Built With
+
+* Kotlin
+* Android Studio
+* Weather API
+
+## 🚀 How to Run
+
+1. Clone the repository
+2. Open in Android Studio
+3. Add your API key
+4. Run the app
+
+## 🔐 Note
+
+API key is not included for security reasons.
+
+## 👨‍💻 Developer
+
+Salman Khan
